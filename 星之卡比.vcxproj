@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Air.cpp" />
+    <ClCompile Include="Air_damage.cpp" />
+    <ClCompile Include="Air_move.cpp" />
+    <ClCompile Include="Animation.cpp" />
+    <ClCompile Include="Barrier.cpp" />
+    <ClCompile Include="BarrierManager.cpp" />
+    <ClCompile Include="boss1.cpp" />
+    <ClCompile Include="boss1_attack1.cpp" />
+    <ClCompile Include="boss1_attack2.cpp" />
+    <ClCompile Include="boss1_damage.cpp" />
+    <ClCompile Include="boss1_death.cpp" />
+    <ClCompile Include="boss1_idle.cpp" />
+    <ClCompile Include="Chain.cpp" />
+    <ClCompile Include="ChainLink.cpp" />
+    <ClCompile Include="ChainLink_damage.cpp" />
+    <ClCompile Include="ChainLink_move.cpp" />
+    <ClCompile Include="Chain_damage.cpp" />
+    <ClCompile Include="Chain_move.cpp" />
+    <ClCompile Include="CutterItem.cpp" />
+    <ClCompile Include="CutterItem_idle.cpp" />
+    <ClCompile Include="Dart.cpp" />
+    <ClCompile Include="Dart_damage.cpp" />
+    <ClCompile Include="Dart_move.cpp" />
+    <ClCompile Include="Enemy2_move.cpp" />
+    <ClCompile Include="Enemy3.cpp" />
+    <ClCompile Include="Enemy3_attack.cpp" />
+    <ClCompile Include="Enemy3_damageA.cpp" />
+    <ClCompile Include="Enemy3_damageB.cpp" />
+    <ClCompile Include="Enemy3_move.cpp" />
+    <ClCompile Include="kirby_cutter_attack.cpp" />
+    <ClCompile Include="SaveManager.cpp" />
+    <ClCompile Include="Enemy2_attack.cpp" />
+    <ClCompile Include="Enemy2_damageA.cpp" />
+    <ClCompile Include="Enemy2_damageB.cpp" />
+    <ClCompile Include="Enemy2.cpp" />
+    <ClCompile Include="Weapon.cpp" />
+    <ClCompile Include="Enemy1.cpp" />
+    <ClCompile Include="Enemy1_damageA.cpp" />
+    <ClCompile Include="Enemy1_damageB.cpp" />
+    <ClCompile Include="Enemy1_move.cpp" />
+    <ClCompile Include="EWManager.cpp" />
+    <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="EnemyManager.cpp" />
+    <ClCompile Include="GameInput.cpp" />
+    <ClCompile Include="GameOutput.cpp" />
+    <ClCompile Include="HWManager.cpp" />
+    <ClCompile Include="Hero.cpp" />
+    <ClCompile Include="Item.cpp" />
+    <ClCompile Include="ItemManager.cpp" />
+    <ClCompile Include="Kirby.cpp" />
+    <ClCompile Include="kirby_big_down.cpp" />
+    <ClCompile Include="kirby_big_downend.cpp" />
+    <ClCompile Include="kirby_big_flip.cpp" />
+    <ClCompile Include="kirby_big_idle.cpp" />
+    <ClCompile Include="kirby_big_jumpup.cpp" />
+    <ClCompile Include="kirby_big_walk.cpp" />
+    <ClCompile Include="kirby_absorb.cpp" />
+    <ClCompile Include="kirby_absorb_over.cpp" />
+    <ClCompile Include="kirby_air.cpp" />
+    <ClCompile Include="kirby_airend.cpp" />
+    <ClCompile Include="kirby_airstart.cpp" />
+    <ClCompile Include="kirby_damage.cpp" />
+    <ClCompile Include="kirby_death.cpp" />
+    <ClCompile Include="kirby_eat.cpp" />
+    <ClCompile Include="kirby_flip.cpp" />
+    <ClCompile Include="kirby_idle.cpp" />
+    <ClCompile Include="kirby_jump_down.cpp" />
+    <ClCompile Include="kirby_jump_flip.cpp" />
+    <ClCompile Include="kirby_jump_up.cpp" />
+    <ClCompile Include="kirby_spit.cpp" />
+    <ClCompile Include="kirby_squat.cpp" />
+    <ClCompile Include="kirby_swallow.cpp" />
+    <ClCompile Include="kirby_walk.cpp" />
+    <ClCompile Include="KJ.cpp" />
+    <ClCompile Include="Level1.cpp" />
+    <ClCompile Include="Level2.cpp" />
+    <ClCompile Include="Lobby.cpp" />
+    <ClCompile Include="Matrix3.cpp" />
+    <ClCompile Include="Mirror.cpp" />
+    <ClCompile Include="Mirror_idle.cpp" />
+    <ClCompile Include="Rect.cpp" />
+    <ClCompile Include="Star.cpp" />
+    <ClCompile Include="Start.cpp" />
+    <ClCompile Include="Star_damage.cpp" />
+    <ClCompile Include="Star_move.cpp" />
+    <ClCompile Include="Stone.cpp" />
+    <ClCompile Include="Stone_damage.cpp" />
+    <ClCompile Include="Stone_move.cpp" />
+    <ClCompile Include="Test.cpp" />
+    <ClCompile Include="Vector2.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Action.h" />
+    <ClInclude Include="ActionWeapon.h" />
+    <ClInclude Include="ActionEnemy.h" />
+    <ClInclude Include="ActionItem.h" />
+    <ClInclude Include="Air.h" />
+    <ClInclude Include="Air_damage.h" />
+    <ClInclude Include="Air_move.h" />
+    <ClInclude Include="Animation.h" />
+    <ClInclude Include="Barrier.h" />
+    <ClInclude Include="BarrierManager.h" />
+    <ClInclude Include="boss1.h" />
+    <ClInclude Include="boss1_attack1.h" />
+    <ClInclude Include="boss1_attack2.h" />
+    <ClInclude Include="boss1_damage.h" />
+    <ClInclude Include="boss1_death.h" />
+    <ClInclude Include="boss1_idle.h" />
+    <ClInclude Include="Chain.h" />
+    <ClInclude Include="ChainLink.h" />
+    <ClInclude Include="ChainLink_damage.h" />
+    <ClInclude Include="ChainLink_move.h" />
+    <ClInclude Include="Chain_damage.h" />
+    <ClInclude Include="Chain_move.h" />
+    <ClInclude Include="CutterItem.h" />
+    <ClInclude Include="CutterItem_idle.h" />
+    <ClInclude Include="Dart.h" />
+    <ClInclude Include="Dart_damage.h" />
+    <ClInclude Include="Dart_move.h" />
+    <ClInclude Include="Enemy2.h" />
+    <ClInclude Include="Enemy3.h" />
+    <ClInclude Include="Enemy3_attack.h" />
+    <ClInclude Include="Enemy3_damageA.h" />
+    <ClInclude Include="Enemy3_damageB.h" />
+    <ClInclude Include="Enemy3_move.h" />
+    <ClInclude Include="kirby_cutter_attack.h" />
+    <ClInclude Include="SaveManager.h" />
+    <ClInclude Include="Enemy2_attack.h" />
+    <ClInclude Include="Enemy2_damageA.h" />
+    <ClInclude Include="Enemy2_damageB.h" />
+    <ClInclude Include="Enemy2_move.h" />
+    <ClInclude Include="Weapon.h" />
+    <ClInclude Include="Enemy1.h" />
+    <ClInclude Include="Enemy1_damageA.h" />
+    <ClInclude Include="Enemy1_damageB.h" />
+    <ClInclude Include="Enemy1_move.h" />
+    <ClInclude Include="EWManager.h" />
+    <ClInclude Include="Enemy.h" />
+    <ClInclude Include="EnemyManager.h" />
+    <ClInclude Include="GameInput.h" />
+    <ClInclude Include="GameOutput.h" />
+    <ClInclude Include="HWManager.h" />
+    <ClInclude Include="Hero.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="ItemManager.h" />
+    <ClInclude Include="kirby_big_down.h" />
+    <ClInclude Include="kirby_big_downend.h" />
+    <ClInclude Include="kirby_big_flip.h" />
+    <ClInclude Include="kirby_big_idle.h" />
+    <ClInclude Include="kirby_big_jumpup.h" />
+    <ClInclude Include="kirby_big_walk.h" />
+    <ClInclude Include="kirby_absorb.h" />
+    <ClInclude Include="kirby_absorb_over.h" />
+    <ClInclude Include="kirby_air.h" />
+    <ClInclude Include="kirby_airend.h" />
+    <ClInclude Include="kirby_airstart.h" />
+    <ClInclude Include="kirby_damage.h" />
+    <ClInclude Include="kirby_death.h" />
+    <ClInclude Include="kirby_eat.h" />
+    <ClInclude Include="kirby_flip.h" />
+    <ClInclude Include="kirby_idle.h" />
+    <ClInclude Include="kirby_jump_down.h" />
+    <ClInclude Include="kirby_jump_flip.h" />
+    <ClInclude Include="kirby_jump_up.h" />
+    <ClInclude Include="kirby_spit.h" />
+    <ClInclude Include="kirby_squat.h" />
+    <ClInclude Include="kirby_swallow.h" />
+    <ClInclude Include="kirby_walk.h" />
+    <ClInclude Include="KJ.h" />
+    <ClInclude Include="Level1.h" />
+    <ClInclude Include="Level2.h" />
+    <ClInclude Include="Lobby.h" />
+    <ClInclude Include="Matrix3.h" />
+    <ClInclude Include="Mirror.h" />
+    <ClInclude Include="Mirror_idle.h" />
+    <ClInclude Include="Rect.h" />
+    <ClInclude Include="Scene.h" />
+    <ClInclude Include="Star.h" />
+    <ClInclude Include="Start.h" />
+    <ClInclude Include="Star_damage.h" />
+    <ClInclude Include="Star_move.h" />
+    <ClInclude Include="Stone.h" />
+    <ClInclude Include="Stone_damage.h" />
+    <ClInclude Include="Stone_move.h" />
+    <ClInclude Include="Test.h" />
+    <ClInclude Include="Vector2.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="飞镖技能说明.md" />
+    <Content Include="飞镖能力系统说明.md" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{c221acc1-a5b8-421d-ae44-280f05b9f6c0}</ProjectGuid>
+    <RootNamespace>星之卡比</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>
+      </AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>
+      </Command>
+      <Message>正在复制素材文件到输出目录...</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <PostBuildEvent>
+      <Command>
+      </Command>
+      <Message>正在复制素材文件到输出目录...</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Users\Administrator\Desktop\cjy\星之卡比\可执行文件;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <PostBuildEvent>
+      <Command>
+      </Command>
+      <Message>正在复制素材文件到输出目录...</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+    <PostBuildEvent>
+      <Command>
+      </Command>
+      <Message>正在复制素材文件到输出目录...</Message>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

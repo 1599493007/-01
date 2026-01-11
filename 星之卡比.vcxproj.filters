@@ -1,0 +1,698 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="工具">
+      <UniqueIdentifier>{2f9265b4-966f-4a80-870d-933f39cc4aed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="工具\向量矩阵">
+      <UniqueIdentifier>{0e9e8c69-85a6-4a80-b1cd-7a4b2f58755b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="工具\输入输出">
+      <UniqueIdentifier>{06e82516-b166-446d-9928-3f95d005a27d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="工具\动画">
+      <UniqueIdentifier>{ab0ec123-a0d9-40aa-8243-3b68ea053c42}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="工具\行为">
+      <UniqueIdentifier>{221e389f-9409-4cb5-9d0a-9cf6013daa34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="工具\框架">
+      <UniqueIdentifier>{d83f56dd-944a-4164-b06f-d9b4591c597c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="工具\锚点">
+      <UniqueIdentifier>{f04d1677-64b3-47b0-b138-1bc0d8d1877a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="场景">
+      <UniqueIdentifier>{ef729f2d-1b98-4452-8dec-9080d256228e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="场景\场景2">
+      <UniqueIdentifier>{f9810142-31ef-49bb-8136-e5e9865b6775}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="场景\场景1">
+      <UniqueIdentifier>{681bcdc2-087d-4042-8b9e-4e23838f39e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="场景\大厅">
+      <UniqueIdentifier>{4c11f35c-bc14-4b53-949a-7e3f76358eef}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="场景\开始菜单">
+      <UniqueIdentifier>{f8458c4d-4508-4827-ba34-7d6b947c91f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色">
+      <UniqueIdentifier>{bac535da-801c-427e-8d8f-abda7dcdd002}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比">
+      <UniqueIdentifier>{cd652968-c99b-46bf-8a06-c87709f1eb50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人">
+      <UniqueIdentifier>{ba692139-fEnemy11-4121-812f-4d847dd8b309}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\管理器">
+      <UniqueIdentifier>{827d1b87-891c-4b37-994b-24571f650abb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\boss">
+      <UniqueIdentifier>{28a069b8-1031-47f5-9298-13de52022db0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\小怪">
+      <UniqueIdentifier>{ba872475-ef46-4fc2-aa56-31c401190995}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\boss\死亡">
+      <UniqueIdentifier>{3d5fd2e9-63ed-4279-ad0e-e245856a7d19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\boss\攻击">
+      <UniqueIdentifier>{99e4d796-e2be-4322-ab3b-28fbd9e58b67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\boss\静止">
+      <UniqueIdentifier>{5738d5d2-9fbf-4206-8e07-ec918261f99b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\小怪\移动">
+      <UniqueIdentifier>{91b7f840-70c6-43a0-bdea-c3003c6cc0d3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\大卡比">
+      <UniqueIdentifier>{20031e5a-5e40-4191-b5fd-30d4b4dc0872}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\大卡比\静止">
+      <UniqueIdentifier>{7b991f4a-e920-4928-a0fb-98df5588dff6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\大卡比\跳跃">
+      <UniqueIdentifier>{38fb5189-db80-424c-8c58-c8cc2e53ca1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\大卡比\行走">
+      <UniqueIdentifier>{575ee4aa-2f3c-4b36-be23-af653ff3d380}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\大卡比\吐出">
+      <UniqueIdentifier>{6c58efb7-7b91-46b0-8f30-f4546c6b5be9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\大卡比\吞下">
+      <UniqueIdentifier>{53ca229c-585c-460f-b3da-9918a9b3b3f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品">
+      <UniqueIdentifier>{57887145-799f-4851-bb6e-ec8a08482380}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\镜子">
+      <UniqueIdentifier>{8ca56f40-8c2f-4158-88a6-67ba4c27b23e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\物品管理">
+      <UniqueIdentifier>{60eeb9f4-4cf3-4f7d-99a0-ebb85330b493}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\障碍">
+      <UniqueIdentifier>{ce5650a5-9871-4a99-ab97-85e8ce6029cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\boss\伤害">
+      <UniqueIdentifier>{97d7dd7d-271c-4ccb-813d-b8a3cb9125c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器">
+      <UniqueIdentifier>{b4cf9175-adea-4539-8793-88b985aa3fdf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\boss武器">
+      <UniqueIdentifier>{901c9e45-a826-4ff1-99fc-295e484edc7e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\卡比武器">
+      <UniqueIdentifier>{573e874b-6a7e-4138-b7ec-e56d65c7de3b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\boss武器\落石">
+      <UniqueIdentifier>{aea5bc85-8d9e-45b7-bf19-a86ebc82e0f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\boss武器\落石\落石运动">
+      <UniqueIdentifier>{8cd6ecca-c20f-4f85-906d-73b5c982ff13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\boss武器\落石\落石伤害">
+      <UniqueIdentifier>{529ad234-ab94-4389-b6d4-c58539752a22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\boss武器\武器管理">
+      <UniqueIdentifier>{5a54e892-d082-4728-93a1-ceca2ee09Enemy1c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\卡比武器\嘴炮">
+      <UniqueIdentifier>{b4483f4c-0eb5-464e-b018-05729a4b6673}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\卡比武器\星星">
+      <UniqueIdentifier>{c7cae24b-4821-415b-aaf4-10e75e06ea35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\卡比武器\武器管理">
+      <UniqueIdentifier>{0783a10e-06cc-40e4-98a9-a93b70a4f253}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\卡比武器\嘴炮\嘴炮伤害">
+      <UniqueIdentifier>{28a71790-6d9f-402c-b306-Enemy162237a8b84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\卡比武器\嘴炮\嘴炮移动">
+      <UniqueIdentifier>{b40f2daa-a6c3-446f-8f6b-354eb7a31a33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\卡比武器\星星\星星伤害">
+      <UniqueIdentifier>{b9a8ce6d-7086-408a-80e2-3b7234f28Enemy1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="物品\武器\卡比武器\星星\星星移动">
+      <UniqueIdentifier>{5e5870e5-100b-472a-b20e-3fd96be4ab57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比">
+      <UniqueIdentifier>{1b9292b7-5ffa-49ba-9aff-76fb6668da0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\飞行">
+      <UniqueIdentifier>{0f30dd30-12ab-4Enemy18-b214-73fd33cdad13}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\死亡">
+      <UniqueIdentifier>{2cafe970-5457-405e-a422-53517919802c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\静止">
+      <UniqueIdentifier>{6abb44db-2d65-4b5d-9e60-29a689ca4042}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\跳跃">
+      <UniqueIdentifier>{028944d7-9b1f-4b6a-b09e-9adf545c3b0f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\下蹲">
+      <UniqueIdentifier>{19728126-0a59-4034-991f-055c575a4944}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\行走">
+      <UniqueIdentifier>{ab8c0ff3-54b8-4c7b-a4de-6e90017a2273}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="工具\存档">
+      <UniqueIdentifier>{bb999344-14a2-477b-93cc-b42285e02ce2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\闪电怪">
+      <UniqueIdentifier>{64eaafdf-49eb-42d8-86c2-57ece074a1d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\飞镖怪">
+      <UniqueIdentifier>{82fe5317-a2e2-4ec4-ac53-8e43ec28d031}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\敌人\小怪\受伤">
+      <UniqueIdentifier>{70de89ec-bfb5-4d21-a292-84bce78658cc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\吸气">
+      <UniqueIdentifier>{e26ebd13-5a6e-4ef8-a241-8114b07fa18d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\吸入体内">
+      <UniqueIdentifier>{9ed593f6-5778-411b-9c4f-77932d56bc87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="角色\卡比\小卡比\受伤">
+      <UniqueIdentifier>{b42e7e90-813a-49b7-adc9-80525e5c5b9c}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Level1.cpp">
+      <Filter>场景\场景1</Filter>
+    </ClCompile>
+    <ClCompile Include="Level2.cpp">
+      <Filter>场景\场景2</Filter>
+    </ClCompile>
+    <ClCompile Include="Lobby.cpp">
+      <Filter>场景\大厅</Filter>
+    </ClCompile>
+    <ClCompile Include="Start.cpp">
+      <Filter>场景\开始菜单</Filter>
+    </ClCompile>
+    <ClCompile Include="Animation.cpp">
+      <Filter>工具\动画</Filter>
+    </ClCompile>
+    <ClCompile Include="KJ.cpp">
+      <Filter>工具\框架</Filter>
+    </ClCompile>
+    <ClCompile Include="Test.cpp">
+      <Filter>工具\锚点</Filter>
+    </ClCompile>
+    <ClCompile Include="GameInput.cpp">
+      <Filter>工具\输入输出</Filter>
+    </ClCompile>
+    <ClCompile Include="GameOutput.cpp">
+      <Filter>工具\输入输出</Filter>
+    </ClCompile>
+    <ClCompile Include="Matrix3.cpp">
+      <Filter>工具\向量矩阵</Filter>
+    </ClCompile>
+    <ClCompile Include="Rect.cpp">
+      <Filter>工具\向量矩阵</Filter>
+    </ClCompile>
+    <ClCompile Include="Vector2.cpp">
+      <Filter>工具\向量矩阵</Filter>
+    </ClCompile>
+    <ClCompile Include="boss1_attack1.cpp">
+      <Filter>角色\敌人\boss\攻击</Filter>
+    </ClCompile>
+    <ClCompile Include="boss1_attack2.cpp">
+      <Filter>角色\敌人\boss\攻击</Filter>
+    </ClCompile>
+    <ClCompile Include="boss1_idle.cpp">
+      <Filter>角色\敌人\boss\静止</Filter>
+    </ClCompile>
+    <ClCompile Include="boss1_damage.cpp">
+      <Filter>角色\敌人\boss\伤害</Filter>
+    </ClCompile>
+    <ClCompile Include="boss1_death.cpp">
+      <Filter>角色\敌人\boss\死亡</Filter>
+    </ClCompile>
+    <ClCompile Include="EnemyManager.cpp">
+      <Filter>角色\敌人\管理器</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy1_damageA.cpp">
+      <Filter>角色\敌人\小怪\受伤</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy1_damageB.cpp">
+      <Filter>角色\敌人\小怪\受伤</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy1_move.cpp">
+      <Filter>角色\敌人\小怪\移动</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_big_idle.cpp">
+      <Filter>角色\卡比\大卡比\静止</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_big_down.cpp">
+      <Filter>角色\卡比\大卡比\跳跃</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_big_downend.cpp">
+      <Filter>角色\卡比\大卡比\跳跃</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_big_jumpup.cpp">
+      <Filter>角色\卡比\大卡比\跳跃</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_spit.cpp">
+      <Filter>角色\卡比\大卡比\吐出</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_swallow.cpp">
+      <Filter>角色\卡比\大卡比\吞下</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_big_walk.cpp">
+      <Filter>角色\卡比\大卡比\行走</Filter>
+    </ClCompile>
+    <ClCompile Include="Hero.cpp">
+      <Filter>角色\卡比</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_absorb.cpp">
+      <Filter>角色\卡比\小卡比\吸气</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_absorb_over.cpp">
+      <Filter>角色\卡比\小卡比\吸气</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_air.cpp">
+      <Filter>角色\卡比\小卡比\飞行</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_airend.cpp">
+      <Filter>角色\卡比\小卡比\飞行</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_airstart.cpp">
+      <Filter>角色\卡比\小卡比\飞行</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_damage.cpp">
+      <Filter>角色\卡比\小卡比\受伤</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_jump_down.cpp">
+      <Filter>角色\卡比\小卡比\跳跃</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_jump_flip.cpp">
+      <Filter>角色\卡比\小卡比\跳跃</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_jump_up.cpp">
+      <Filter>角色\卡比\小卡比\跳跃</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_squat.cpp">
+      <Filter>角色\卡比\小卡比\下蹲</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_flip.cpp">
+      <Filter>角色\卡比\小卡比\行走</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_walk.cpp">
+      <Filter>角色\卡比\小卡比\行走</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_idle.cpp">
+      <Filter>角色\卡比\小卡比\静止</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_eat.cpp">
+      <Filter>角色\卡比\小卡比\吸入体内</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_death.cpp">
+      <Filter>角色\卡比\小卡比\死亡</Filter>
+    </ClCompile>
+    <ClCompile Include="Mirror.cpp">
+      <Filter>物品\镜子</Filter>
+    </ClCompile>
+    <ClCompile Include="Mirror_idle.cpp">
+      <Filter>物品\镜子</Filter>
+    </ClCompile>
+    <ClCompile Include="Stone_damage.cpp">
+      <Filter>物品\武器\boss武器\落石\落石伤害</Filter>
+    </ClCompile>
+    <ClCompile Include="Stone_move.cpp">
+      <Filter>物品\武器\boss武器\落石\落石运动</Filter>
+    </ClCompile>
+    <ClCompile Include="EWManager.cpp">
+      <Filter>物品\武器\boss武器\武器管理</Filter>
+    </ClCompile>
+    <ClCompile Include="HWManager.cpp">
+      <Filter>物品\武器\卡比武器\武器管理</Filter>
+    </ClCompile>
+    <ClCompile Include="Star_damage.cpp">
+      <Filter>物品\武器\卡比武器\星星\星星伤害</Filter>
+    </ClCompile>
+    <ClCompile Include="Star_move.cpp">
+      <Filter>物品\武器\卡比武器\星星\星星移动</Filter>
+    </ClCompile>
+    <ClCompile Include="Star.cpp">
+      <Filter>物品\武器\卡比武器\星星</Filter>
+    </ClCompile>
+    <ClCompile Include="Air_damage.cpp">
+      <Filter>物品\武器\卡比武器\嘴炮\嘴炮伤害</Filter>
+    </ClCompile>
+    <ClCompile Include="Air_move.cpp">
+      <Filter>物品\武器\卡比武器\嘴炮\嘴炮移动</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemManager.cpp">
+      <Filter>物品\物品管理</Filter>
+    </ClCompile>
+    <ClCompile Include="Barrier.cpp">
+      <Filter>物品\障碍</Filter>
+    </ClCompile>
+    <ClCompile Include="BarrierManager.cpp">
+      <Filter>物品\障碍</Filter>
+    </ClCompile>
+    <ClCompile Include="Item.cpp">
+      <Filter>物品</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy1.cpp">
+      <Filter>角色\敌人\小怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>角色\敌人</Filter>
+    </ClCompile>
+    <ClCompile Include="boss1.cpp">
+      <Filter>角色\敌人\boss</Filter>
+    </ClCompile>
+    <ClCompile Include="kirby_big_flip.cpp">
+      <Filter>角色\卡比\大卡比\行走</Filter>
+    </ClCompile>
+    <ClCompile Include="Kirby.cpp" />
+    <ClCompile Include="Stone.cpp">
+      <Filter>物品\武器\boss武器\落石</Filter>
+    </ClCompile>
+    <ClCompile Include="Air.cpp">
+      <Filter>物品\武器\卡比武器\嘴炮</Filter>
+    </ClCompile>
+    <ClCompile Include="Weapon.cpp">
+      <Filter>物品\武器</Filter>
+    </ClCompile>
+    <ClCompile Include="SaveManager.cpp">
+      <Filter>工具\存档</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy2_attack.cpp">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy2_damageA.cpp">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy2_damageB.cpp">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy2.cpp">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy2_move.cpp">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy3.cpp">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy3_attack.cpp">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy3_damageA.cpp">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy3_damageB.cpp">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy3_move.cpp">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClCompile>
+    <ClCompile Include="Chain.cpp" />
+    <ClCompile Include="ChainLink.cpp" />
+    <ClCompile Include="ChainLink_damage.cpp" />
+    <ClCompile Include="ChainLink_move.cpp" />
+    <ClCompile Include="Chain_damage.cpp" />
+    <ClCompile Include="Chain_move.cpp" />
+    <ClCompile Include="CutterItem.cpp" />
+    <ClCompile Include="CutterItem_idle.cpp" />
+    <ClCompile Include="Dart.cpp" />
+    <ClCompile Include="Dart_damage.cpp" />
+    <ClCompile Include="Dart_move.cpp" />
+    <ClCompile Include="kirby_cutter_attack.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Level1.h">
+      <Filter>场景\场景1</Filter>
+    </ClInclude>
+    <ClInclude Include="Level2.h">
+      <Filter>场景\场景2</Filter>
+    </ClInclude>
+    <ClInclude Include="Lobby.h">
+      <Filter>场景\大厅</Filter>
+    </ClInclude>
+    <ClInclude Include="Start.h">
+      <Filter>场景\开始菜单</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>场景</Filter>
+    </ClInclude>
+    <ClInclude Include="Animation.h">
+      <Filter>工具\动画</Filter>
+    </ClInclude>
+    <ClInclude Include="KJ.h">
+      <Filter>工具\框架</Filter>
+    </ClInclude>
+    <ClInclude Include="Test.h">
+      <Filter>工具\锚点</Filter>
+    </ClInclude>
+    <ClInclude Include="GameInput.h">
+      <Filter>工具\输入输出</Filter>
+    </ClInclude>
+    <ClInclude Include="GameOutput.h">
+      <Filter>工具\输入输出</Filter>
+    </ClInclude>
+    <ClInclude Include="Matrix3.h">
+      <Filter>工具\向量矩阵</Filter>
+    </ClInclude>
+    <ClInclude Include="Rect.h">
+      <Filter>工具\向量矩阵</Filter>
+    </ClInclude>
+    <ClInclude Include="Vector2.h">
+      <Filter>工具\向量矩阵</Filter>
+    </ClInclude>
+    <ClInclude Include="Action.h">
+      <Filter>工具\行为</Filter>
+    </ClInclude>
+    <ClInclude Include="ActionWeapon.h">
+      <Filter>工具\行为</Filter>
+    </ClInclude>
+    <ClInclude Include="ActionEnemy.h">
+      <Filter>工具\行为</Filter>
+    </ClInclude>
+    <ClInclude Include="ActionItem.h">
+      <Filter>工具\行为</Filter>
+    </ClInclude>
+    <ClInclude Include="boss1_attack1.h">
+      <Filter>角色\敌人\boss\攻击</Filter>
+    </ClInclude>
+    <ClInclude Include="boss1_attack2.h">
+      <Filter>角色\敌人\boss\攻击</Filter>
+    </ClInclude>
+    <ClInclude Include="boss1_idle.h">
+      <Filter>角色\敌人\boss\静止</Filter>
+    </ClInclude>
+    <ClInclude Include="boss1_damage.h">
+      <Filter>角色\敌人\boss\伤害</Filter>
+    </ClInclude>
+    <ClInclude Include="boss1_death.h">
+      <Filter>角色\敌人\boss\死亡</Filter>
+    </ClInclude>
+    <ClInclude Include="EnemyManager.h">
+      <Filter>角色\敌人\管理器</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy1_damageA.h">
+      <Filter>角色\敌人\小怪\受伤</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy1_damageB.h">
+      <Filter>角色\敌人\小怪\受伤</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy1_move.h">
+      <Filter>角色\敌人\小怪\移动</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_big_idle.h">
+      <Filter>角色\卡比\大卡比\静止</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_big_down.h">
+      <Filter>角色\卡比\大卡比\跳跃</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_big_downend.h">
+      <Filter>角色\卡比\大卡比\跳跃</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_big_jumpup.h">
+      <Filter>角色\卡比\大卡比\跳跃</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_spit.h">
+      <Filter>角色\卡比\大卡比\吐出</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_swallow.h">
+      <Filter>角色\卡比\大卡比\吞下</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_big_walk.h">
+      <Filter>角色\卡比\大卡比\行走</Filter>
+    </ClInclude>
+    <ClInclude Include="Hero.h">
+      <Filter>角色\卡比</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_absorb.h">
+      <Filter>角色\卡比\小卡比\吸气</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_absorb_over.h">
+      <Filter>角色\卡比\小卡比\吸气</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_air.h">
+      <Filter>角色\卡比\小卡比\飞行</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_airend.h">
+      <Filter>角色\卡比\小卡比\飞行</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_airstart.h">
+      <Filter>角色\卡比\小卡比\飞行</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_damage.h">
+      <Filter>角色\卡比\小卡比\受伤</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_jump_down.h">
+      <Filter>角色\卡比\小卡比\跳跃</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_jump_flip.h">
+      <Filter>角色\卡比\小卡比\跳跃</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_jump_up.h">
+      <Filter>角色\卡比\小卡比\跳跃</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_squat.h">
+      <Filter>角色\卡比\小卡比\下蹲</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_flip.h">
+      <Filter>角色\卡比\小卡比\行走</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_walk.h">
+      <Filter>角色\卡比\小卡比\行走</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_idle.h">
+      <Filter>角色\卡比\小卡比\静止</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_eat.h">
+      <Filter>角色\卡比\小卡比\吸入体内</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_death.h">
+      <Filter>角色\卡比\小卡比\死亡</Filter>
+    </ClInclude>
+    <ClInclude Include="Mirror.h">
+      <Filter>物品\镜子</Filter>
+    </ClInclude>
+    <ClInclude Include="Mirror_idle.h">
+      <Filter>物品\镜子</Filter>
+    </ClInclude>
+    <ClInclude Include="Stone_damage.h">
+      <Filter>物品\武器\boss武器\落石\落石伤害</Filter>
+    </ClInclude>
+    <ClInclude Include="Stone_move.h">
+      <Filter>物品\武器\boss武器\落石\落石运动</Filter>
+    </ClInclude>
+    <ClInclude Include="EWManager.h">
+      <Filter>物品\武器\boss武器\武器管理</Filter>
+    </ClInclude>
+    <ClInclude Include="HWManager.h">
+      <Filter>物品\武器\卡比武器\武器管理</Filter>
+    </ClInclude>
+    <ClInclude Include="Star_damage.h">
+      <Filter>物品\武器\卡比武器\星星\星星伤害</Filter>
+    </ClInclude>
+    <ClInclude Include="Star_move.h">
+      <Filter>物品\武器\卡比武器\星星\星星移动</Filter>
+    </ClInclude>
+    <ClInclude Include="Star.h">
+      <Filter>物品\武器\卡比武器\星星</Filter>
+    </ClInclude>
+    <ClInclude Include="Air_damage.h">
+      <Filter>物品\武器\卡比武器\嘴炮\嘴炮伤害</Filter>
+    </ClInclude>
+    <ClInclude Include="Air_move.h">
+      <Filter>物品\武器\卡比武器\嘴炮\嘴炮移动</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemManager.h">
+      <Filter>物品\物品管理</Filter>
+    </ClInclude>
+    <ClInclude Include="Barrier.h">
+      <Filter>物品\障碍</Filter>
+    </ClInclude>
+    <ClInclude Include="BarrierManager.h">
+      <Filter>物品\障碍</Filter>
+    </ClInclude>
+    <ClInclude Include="Item.h">
+      <Filter>物品</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy1.h">
+      <Filter>角色\敌人\小怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>角色\敌人</Filter>
+    </ClInclude>
+    <ClInclude Include="boss1.h">
+      <Filter>角色\敌人\boss</Filter>
+    </ClInclude>
+    <ClInclude Include="kirby_big_flip.h">
+      <Filter>角色\卡比\大卡比\行走</Filter>
+    </ClInclude>
+    <ClInclude Include="Stone.h">
+      <Filter>物品\武器\boss武器\落石</Filter>
+    </ClInclude>
+    <ClInclude Include="Air.h">
+      <Filter>物品\武器\卡比武器\嘴炮</Filter>
+    </ClInclude>
+    <ClInclude Include="Weapon.h">
+      <Filter>物品\武器</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveManager.h">
+      <Filter>工具\存档</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy2_attack.h">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy2_damageA.h">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy2_damageB.h">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy2_move.h">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy2.h">
+      <Filter>角色\敌人\飞镖怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy3.h">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy3_attack.h">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy3_damageA.h">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy3_damageB.h">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy3_move.h">
+      <Filter>角色\敌人\闪电怪</Filter>
+    </ClInclude>
+    <ClInclude Include="Chain.h" />
+    <ClInclude Include="ChainLink.h" />
+    <ClInclude Include="ChainLink_damage.h" />
+    <ClInclude Include="ChainLink_move.h" />
+    <ClInclude Include="Chain_damage.h" />
+    <ClInclude Include="Chain_move.h" />
+    <ClInclude Include="CutterItem.h" />
+    <ClInclude Include="CutterItem_idle.h" />
+    <ClInclude Include="Dart.h" />
+    <ClInclude Include="Dart_damage.h" />
+    <ClInclude Include="Dart_move.h" />
+    <ClInclude Include="kirby_cutter_attack.h" />
+  </ItemGroup>
+</Project>
